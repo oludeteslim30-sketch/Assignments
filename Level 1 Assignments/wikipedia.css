@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.wiki {
+  display: grid;
+  grid-template-columns: 300px 250px 300px;
+  grid-template-rows: 120px 450px;
+  gap: 10px;
+  width: 880px;
+  margin: 20px auto;
+}
+.title {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  text-align: center;
+  padding-top: 20px;
+}
+.title h1 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 40px;
+}
+.title p {
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+.left,
+.right {
+  display: grid;
+  grid-template-rows: 90px 90px 90px 90px 90px;
+}
+.left {
+  text-align: right;
+}
+.right {
+  text-align: left;
+}
+.logo img {
+  width: 100%;
+}
+.lang a {
+  color: #3366cc;
+  font-weight: bold;
+  font-size: 18px;
+  text-decoration: none;
+}
+.lang p {
+  color: #666;
+  font-size: 13px;
+  margin-top: 4px;
+}
